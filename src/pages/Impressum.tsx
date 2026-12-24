@@ -1,4 +1,4 @@
-// TODO: Platzhalter (Namen, Adresse) ersetzen; Vertretungsberechtigte etc. ergänzen.
+// TODO: Platzhalter-Namen ersetzen; Vertretungsberechtigte etc. ergänzen.
 const gesellschafter = [
   'Max Mustermann',
   'Erika Mustermann',
@@ -14,9 +14,9 @@ function Impressum() {
       <address>
         Sphere 9O9 GbR
         <br />
-        Musterstraße 1
+        Sandkuhle 10
         <br />
-        12345 Musterstadt
+        24103 Kiel
       </address>
 
       <h2>Kontakt</h2>
