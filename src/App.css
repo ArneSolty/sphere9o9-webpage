@@ -21,6 +21,8 @@ main {
   display: flex;
   flex-direction: column;
   padding: 48px clamp(20px, 5vw, 64px);
+  /* The tilted tape is wider than the window. */
+  overflow-x: clip;
 }
 
 .home {
@@ -33,6 +35,35 @@ main {
   }
   p {
     margin: 0;
+  }
+}
+
+/* Barrier tape across the whole window, drawn with CSS only. */
+.tape {
+  --stripe: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 110vw;
+  height: clamp(64px, 9vw, 96px);
+  margin: clamp(48px, 8vw, 64px) calc(50% - 55vw) 0;
+  transform: rotate(-3deg);
+  border-block: 3px solid var(--fg);
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--fg) 0 var(--stripe),
+    var(--bg) var(--stripe) calc(2 * var(--stripe))
+  );
+
+  span {
+    padding: 6px 18px;
+    border: 3px solid var(--fg);
+    background: var(--bg);
+    font-size: clamp(16px, 3vw, 28px);
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    white-space: nowrap;
   }
 }
 
