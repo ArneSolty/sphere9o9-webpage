@@ -1,9 +1,5 @@
-// TODO: Platzhalter-Namen ersetzen; Vertretungsberechtigte etc. ergänzen.
-const gesellschafter = [
-  'Max Mustermann',
-  'Erika Mustermann',
-  'Moritz Mustermann',
-]
+// TODO: Vertretungsberechtigte etc. ergänzen.
+const gesellschafter = ['Van Nguyen', 'Arne Solty', 'Wladislaw Martin']
 
 function Impressum() {
   return (
