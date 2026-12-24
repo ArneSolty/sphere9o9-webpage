@@ -1,8 +1,8 @@
 :root {
-  /* Black on white, inverted when the system prefers dark mode. */
-  color-scheme: light dark;
-  --fg: light-dark(#000, #fff);
-  --bg: light-dark(#fff, #000);
+  /* Always dark: white on black, whatever the system setting. */
+  color-scheme: dark;
+  --fg: #fff;
+  --bg: #000;
 
   font: 18px/1.5 system-ui, 'Segoe UI', Roboto, sans-serif;
   color: var(--fg);
