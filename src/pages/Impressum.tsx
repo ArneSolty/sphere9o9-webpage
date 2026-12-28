@@ -1,31 +1,28 @@
-// TODO: zweiten schnellen Kontaktweg (z. B. Telefon) ergänzen.
-const gesellschafter = ['Van Nguyen', 'Arne Solty', 'Wladislaw Martin']
+import { company } from '../company.ts'
 
+// TODO: zweiten schnellen Kontaktweg (z. B. Telefon) ergänzen.
 function Impressum() {
   return (
-    <article className="impressum">
+    <article className="legal">
       <h1>Impressum</h1>
 
       <h2>Angaben gemäß § 5 DDG:</h2>
       <address>
-        Sphere 9O9 GbR
+        {company.name}
         <br />
-        Sandkuhle 10
+        {company.street}
         <br />
-        24103 Kiel
+        {company.city}
       </address>
 
       <h2>Kontakt</h2>
       <p>
-        E-Mail:{' '}
-        <a href="mailto:sphere.nineonine@gmail.com">
-          sphere.nineonine@gmail.com
-        </a>
+        E-Mail: <a href={`mailto:${company.email}`}>{company.email}</a>
       </p>
 
       <h2>Vertreten durch die Gesellschafter:</h2>
       <ul>
-        {gesellschafter.map((name) => (
+        {company.partners.map((name) => (
           <li key={name}>{name}</li>
         ))}
       </ul>

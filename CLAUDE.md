@@ -10,6 +10,13 @@ Live unter https://spherenineonine.com über GitHub Pages; Repository `ArneSolty
 - Änderungen auf einem Branch machen, committen und den Branch pushen ist in Ordnung (wird nicht veröffentlicht). Danach Bescheid geben und auf das Go warten.
 - Auch keinen Workflow manuell starten und keine Pages-Einstellungen ändern ohne Anweisung.
 
+## Datenschutzerklärung aktuell halten
+
+- `src/pages/Datenschutz.tsx` muss zur Seite passen. **Bei jedem neuen Feature, das personenbezogene Daten verarbeitet** (Formulare, eingebettete Inhalte, Karten, Videos, Analyse/Tracking, Cookies, externe Schriften oder Skripte, neue Dienstleister, anderes Hosting), die Erklärung im selben Branch ergänzen und das „Stand“-Datum anpassen.
+- Gilt auch umgekehrt: Fällt ein Dienst weg, den Abschnitt entfernen.
+- Firmendaten (Name, Anschrift, E-Mail, Gesellschafter) stehen nur in `src/company.ts`; Impressum und Datenschutz lesen von dort.
+- Rechtliche Texte nur mit Hinweis „keine Rechtsberatung“ formulieren; unsichere Fakten (z. B. Zertifizierungen von Dienstleistern) nicht behaupten.
+
 ## Gestaltung
 
 - **Mobile First:** zuerst für das Handy (~390 px) gestalten und prüfen, dann Desktop.

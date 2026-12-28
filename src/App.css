@@ -11,6 +11,12 @@ footer {
   padding: 24px clamp(20px, 5vw, 64px);
 }
 
+footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 32px;
+}
+
 header {
   border-bottom: 1px solid var(--fg);
 }
@@ -136,11 +142,16 @@ main {
   }
 }
 
-.impressum {
+/* Impressum and privacy policy. */
+.legal {
+  max-width: 70ch;
+  overflow-wrap: break-word;
+
   h1 {
     margin: 0 0 48px;
     font-size: clamp(36px, 6vw, 64px);
     letter-spacing: -0.03em;
+    hyphens: manual;
   }
   h2 {
     margin: 32px 0 8px;
@@ -152,9 +163,19 @@ main {
   p {
     margin: 0;
   }
+  p + p,
+  address + p,
+  p + ul,
+  ul + p {
+    margin-top: 12px;
+  }
   ul {
     margin: 0;
     padding: 0;
     list-style: none;
+  }
+  ul.bullets {
+    padding-left: 1.2em;
+    list-style: disc;
   }
 }

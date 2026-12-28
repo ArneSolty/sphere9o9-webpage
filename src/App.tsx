@@ -1,14 +1,21 @@
 import './App.css'
 import Home from './pages/Home.tsx'
 import Impressum from './pages/Impressum.tsx'
+import Datenschutz from './pages/Datenschutz.tsx'
 import SiteName from './components/SiteName.tsx'
 
 // '/' on an own domain, '/<repository>/' on github.io.
 const base = import.meta.env.BASE_URL
 const impressumUrl = `${base}impressum/`
+const datenschutzUrl = `${base}datenschutz/`
 
 // Each page has its own HTML entry (see vite.config.ts), so plain links suffice.
-const isImpressum = `${window.location.pathname}/`.startsWith(impressumUrl)
+const path = `${window.location.pathname}/`
+const Page = path.startsWith(impressumUrl)
+  ? Impressum
+  : path.startsWith(datenschutzUrl)
+    ? Datenschutz
+    : Home
 
 function App() {
   return (
@@ -18,9 +25,14 @@ function App() {
           <SiteName />
         </a>
       </header>
-      <main>{isImpressum ? <Impressum /> : <Home />}</main>
+      <main>
+        <Page />
+      </main>
       <footer>
-        <a href={impressumUrl}>Impressum</a>
+        <nav aria-label="Rechtliches">
+          <a href={impressumUrl}>Impressum</a>
+          <a href={datenschutzUrl}>Datenschutz</a>
+        </nav>
       </footer>
     </>
   )

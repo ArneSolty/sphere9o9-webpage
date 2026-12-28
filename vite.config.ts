@@ -46,7 +46,7 @@ export default defineConfig({
   plugins: [react(), tailscaleServe()],
   build: {
     rolldownOptions: {
-      input: ['index.html', 'impressum/index.html'],
+      input: ['index.html', 'impressum/index.html', 'datenschutz/index.html'],
     },
   },
   server: {
