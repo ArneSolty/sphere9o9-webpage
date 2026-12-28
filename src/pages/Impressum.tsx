@@ -1,4 +1,4 @@
-// TODO: Vertretungsberechtigte etc. ergänzen.
+// TODO: zweiten schnellen Kontaktweg (z. B. Telefon) ergänzen.
 const gesellschafter = ['Van Nguyen', 'Arne Solty', 'Wladislaw Martin']
 
 function Impressum() {
@@ -6,7 +6,7 @@ function Impressum() {
     <article className="impressum">
       <h1>Impressum</h1>
 
-      <h2>Anschrift</h2>
+      <h2>Angaben gemäß § 5 DDG:</h2>
       <address>
         Sphere 9O9 GbR
         <br />
@@ -23,7 +23,7 @@ function Impressum() {
         </a>
       </p>
 
-      <h2>Gesellschafter</h2>
+      <h2>Vertreten durch Gesellschafter:</h2>
       <ul>
         {gesellschafter.map((name) => (
           <li key={name}>{name}</li>
