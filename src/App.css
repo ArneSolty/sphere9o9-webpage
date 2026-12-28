@@ -164,6 +164,7 @@ main {
     margin: 0;
   }
   p + p,
+  p + address,
   address + p,
   p + ul,
   ul + p {
@@ -177,5 +178,8 @@ main {
   ul.bullets {
     padding-left: 1.2em;
     list-style: disc;
+  }
+  .legal-date {
+    margin-top: 32px;
   }
 }
