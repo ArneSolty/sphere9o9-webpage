@@ -1,6 +1,7 @@
 import './App.css'
 import Home from './pages/Home.tsx'
 import Impressum from './pages/Impressum.tsx'
+import SiteName from './components/SiteName.tsx'
 
 // '/' on an own domain, '/<repository>/' on github.io.
 const base = import.meta.env.BASE_URL
@@ -14,7 +15,7 @@ function App() {
     <>
       <header>
         <a href={base} className="brand">
-          Sphere 9O9
+          <SiteName />
         </a>
       </header>
       <main>{isImpressum ? <Impressum /> : <Home />}</main>

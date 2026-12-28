@@ -1,3 +1,5 @@
+import SiteName from '../components/SiteName.tsx'
+
 function Home() {
   return (
     <section className="home">
@@ -6,7 +8,9 @@ function Home() {
         <span />
         <span />
       </div>
-      <h1>Sphere 9O9</h1>
+      <h1>
+        <SiteName />
+      </h1>
       <p>Hier entsteht unsere neue Webseite.</p>
       <div className="tape" role="img" aria-label="Under construction">
         <span aria-hidden="true">Under construction</span>
