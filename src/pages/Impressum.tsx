@@ -23,7 +23,7 @@ function Impressum() {
         </a>
       </p>
 
-      <h2>Vertreten durch Gesellschafter:</h2>
+      <h2>Vertreten durch die Gesellschafter:</h2>
       <ul>
         {gesellschafter.map((name) => (
           <li key={name}>{name}</li>
