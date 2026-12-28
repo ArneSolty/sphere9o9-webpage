@@ -5,7 +5,9 @@
 function SiteName() {
   return (
     <>
-      <span aria-hidden="true">SPHΞRE 9O9</span>
+      <span className="site-name" aria-hidden="true">
+        SPHΞRE 9O9
+      </span>
       <span className="sr-only">Sphere 9O9</span>
     </>
   )

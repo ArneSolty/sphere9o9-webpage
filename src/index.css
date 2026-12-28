@@ -1,3 +1,16 @@
+/*
+ * Play Bold (SIL Open Font License, see assets/fonts/Play-OFL.txt), served
+ * from this site instead of Google. Only the glyphs of "SPHΞRE 9O9" are in
+ * the file: if the name changes, download a new subset (Google Fonts css2
+ * API with &text=...).
+ */
+@font-face {
+  font-family: 'SiteName';
+  src: url('./assets/fonts/play-700-sitename.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+
 :root {
   /* Always dark: white on black, whatever the system setting. */
   color-scheme: dark;
@@ -11,6 +24,11 @@
 
 body {
   margin: 0;
+}
+
+.site-name {
+  font-family: 'SiteName', system-ui, sans-serif;
+  font-weight: 700;
 }
 
 /* Read by screen readers, not shown. */
